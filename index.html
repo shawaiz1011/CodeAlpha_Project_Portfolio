@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shawaiz.Dev | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<canvas id="bg-canvas"></canvas>
+
+<nav id="navbar">
+  <div class="nav-logo">SHAWAIZ.DEV</div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div style="position:absolute;top:20px;right:5vw;font-size:1.8rem;cursor:pointer;color:var(--muted)" onclick="toggleMenu()">✕</div>
+  <a href="#hero" onclick="toggleMenu()">Home</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#skills" onclick="toggleMenu()">Skills</a>
+  <a href="#projects" onclick="toggleMenu()">Projects</a>
+  <a href="#resume" onclick="toggleMenu()">Resume</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<section id="hero">
+  <div class="hero-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-badge"><span class="dot"></span> Available for Work</div>
+    <h1 class="hero-name">
+      <span class="line1">MUHAMMAD</span>
+      <span class="line2" id="typedName">SHAWAIZ</span>
+    </h1>
+    <p class="hero-role">
+      <span id="typedRole">Full Stack Web Developer</span><span class="typing-cursor"></span>
+    </p>
+    <p class="hero-desc">A passionate web developer from Pakistan, building responsive and user-friendly websites with modern tools. Currently learning, growing, and turning ideas into real digital experiences.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects ↗</a>
+      <a href="#contact" class="btn-outline">Hire Me</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    Scroll to explore
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label">Who I Am</div>
+      <h2 class="section-title">ABOUT <span class="accent">ME</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-frame">
+          <div class="about-img-inner">👨‍💻</div>
+        </div>
+        <div class="about-img-badge">
+          <span>3+</span>
+          <span style="font-size:0.7rem;letter-spacing:1px">YEARS EXP</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p>Hello! I'm <strong style="color:var(--text)">Muhammad Shawaiz</strong>, a passionate web developer from <strong style="color:var(--accent3)">Pakistan 🇵🇰</strong>. I have recently completed my intermediate education and am now preparing to join a Computer Science program at university.</p>
+        <p>I am currently enrolled at <strong style="color:var(--accent2)">Saylani Mass IT Sukkur</strong> in a Full-Stack Web Development program, and for the past two months I have also been taking an <strong style="color:var(--accent2)">Animation 3D & VFX course at IBA Sukkur</strong> — which is sharpening my creativity and design sense, directly improving my understanding of visual design and user experience.</p>
+        <p>I am also exploring <strong style="color:var(--text)">Artificial Intelligence (AI)</strong> and have studied the basics of ethical hacking for a better understanding of cybersecurity. I work with modern web tools to design and build responsive, user-friendly websites that are clean, reliable, and ready for real-world use.</p>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-num">4+</div>
+            <div class="stat-lbl">Projects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">2+</div>
+            <div class="stat-lbl">Courses</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">1+</div>
+            <div class="stat-lbl">Year Learning</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label">What I Do</div>
+      <h2 class="section-title">MY <span class="accent">SKILLS</span></h2>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <div class="skill-card reveal">
+        <span class="skill-icon">🎨</span>
+        <div class="skill-name">FRONTEND</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>HTML / CSS</span><span>95%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>JavaScript</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>React / Next.js</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Tailwind</span><span class="tag">TypeScript</span><span class="tag">Vue</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <span class="skill-icon">⚙️</span>
+        <div class="skill-name">BACKEND</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Node.js</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>Python</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>REST APIs</span><span>92%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="92"></div></div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Express</span><span class="tag">FastAPI</span><span class="tag">GraphQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <span class="skill-icon">🗄️</span>
+        <div class="skill-name">DATABASE</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>MongoDB</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>PostgreSQL</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>Redis</span><span>72%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="72"></div></div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">MySQL</span><span class="tag">Firebase</span><span class="tag">Supabase</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <span class="skill-icon">🚀</span>
+        <div class="skill-name">DEVOPS</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Git / GitHub</span><span>93%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="93"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>Docker</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-bar-wrap" style="margin-top:10px">
+          <div class="skill-bar-label"><span>CI/CD</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">AWS</span><span class="tag">Vercel</span><span class="tag">Netlify</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label">What I've Built</div>
+      <h2 class="section-title">MY <span class="accent">PROJECTS</span></h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-img" style="background: linear-gradient(135deg, #1a0a00, #3d1a00);">🍽️</div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-type">Restaurant Website</span>
+            <div class="project-links">
+              <a href="#" class="project-link" title="GitHub">⌨</a>
+              <a href="#" class="project-link" title="Live">↗</a>
+            </div>
+          </div>
+          <div class="project-title">THE SPICE HOUSE</div>
+          <p class="project-desc">A fully responsive restaurant website with menu showcase, reservation section, and elegant food gallery. Smooth animations throughout.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img" style="background: linear-gradient(135deg, #0d1b2a, #1b263b);">📱</div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-type">Social Media Platform</span>
+            <div class="project-links">
+              <a href="#" class="project-link">⌨</a>
+              <a href="#" class="project-link">↗</a>
+            </div>
+          </div>
+          <div class="project-title">CONNECTIFY</div>
+          <p class="project-desc">A social media platform UI with post feeds, user profiles, stories section, and interactive like/comment features.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img" style="background: linear-gradient(135deg, #001a12, #00261a);">✅</div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-type">Productivity App</span>
+            <div class="project-links">
+              <a href="#" class="project-link">⌨</a>
+              <a href="#" class="project-link">↗</a>
+            </div>
+          </div>
+          <div class="project-title">TASKFLOW</div>
+          <p class="project-desc">A task management web app to organize daily tasks with drag-and-drop, priority labels, and progress tracking.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img" style="background: linear-gradient(135deg, #1a003d, #2d006b);">🌐</div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-type">Personal Portfolio</span>
+            <div class="project-links">
+              <a href="#" class="project-link">⌨</a>
+              <a href="#" class="project-link">↗</a>
+            </div>
+          </div>
+          <div class="project-title">PERSONAL PORTFOLIO</div>
+          <p class="project-desc">A modern, animated personal portfolio website with smooth scroll, particle background, typed text effects, and full responsiveness.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="section-wrap">
+    <div class="reveal">
+      <div class="section-label">My Journey</div>
+      <h2 class="section-title">RESUME &amp; <span class="accent">EXPERIENCE</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-date">2025 — 2029</div>
+        <div class="timeline-role">BACHELOR IN COMPUTER SCIENCE</div>
+        <div class="timeline-company">Shah Abdul Latif University · Sukkur, Pakistan</div>
+        <p class="timeline-desc">Currently enrolled in BS Computer Science program, focusing on software engineering, programming fundamentals, data structures, and modern computing technologies.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-date">2024 — Present</div>
+        <div class="timeline-role">FULL STACK WEB DEVELOPMENT</div>
+        <div class="timeline-company">Saylani Mass IT Training · Sukkur</div>
+        <p class="timeline-desc">Learning full-stack web development including HTML, CSS, JavaScript, Bootstrap, and modern frameworks. Building real-world responsive websites and web applications from scratch.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-date">2024 — Present</div>
+        <div class="timeline-role">ANIMATION 3D & VFX COURSE</div>
+        <div class="timeline-company">IBA Sukkur · Institute of Business Administration</div>
+        <p class="timeline-desc">Enrolled for the past 2 months in a professional 3D Animation and VFX program. This course is enhancing creativity and design sense, improving understanding of visual design and user experience for web projects.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-date">2024</div>
+        <div class="timeline-role">ETHICAL HACKING & AI FUNDAMENTALS</div>
+        <div class="timeline-company">IBA Sukkur · Self Learning</div>
+        <p class="timeline-desc">Studied the basics of ethical hacking for cybersecurity awareness, along with Artificial Intelligence fundamentals to stay ahead in the rapidly evolving tech landscape.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-date">2022 — 2024</div>
+        <div class="timeline-role">INTERMEDIATE EDUCATION</div>
+        <div class="timeline-company">Sukkur, Pakistan</div>
+        <p class="timeline-desc">Successfully completed intermediate (FSc/ICS) education and began exploring web development and technology during this period, building a strong foundation before university.</p>
+      </div>
+    </div>
+    <div class="resume-download reveal">
+      <a href="#" class="btn-primary">Download Resume ↓</a>
+      <a href="#contact" class="btn-outline">Let's Talk →</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-wrap">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="justify-content:center">Get In Touch</div>
+      <h2 class="section-title">CONTACT <span class="accent">ME</span></h2>
+    </div>
+    <div class="contact-inner">
+      <p class="contact-subtitle reveal">Have a project in mind or just want to say hi? My inbox is always open. I'll do my best to get back to you!</p>
+      <div class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Muhammad Shawaiz" id="formName">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="juttshawez067@gmail.com" id="formEmail">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="Project Collaboration" id="formSubject">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell me about your project..." id="formMsg"></textarea>
+        </div>
+        <div>
+          <button class="btn-primary" onclick="submitForm()" style="width:100%;justify-content:center">Send Message ✉</button>
+        </div>
+        <div class="form-submit-msg" id="formMsg2">✅ Message sent! I'll get back to you within 24 hours.</div>
+      </div>
+      <div class="contact-socials reveal">
+        <a href="https://github.com/" class="social-btn">🐙 GitHub</a>
+        <a href="https://linkedin.com/" class="social-btn">💼 LinkedIn</a>
+        <a href="mailto:juttshawez067@gmail.com" class="social-btn">📧 juttshawez067@gmail.com</a>
+        <a href="tel:+923313711752" class="social-btn">📞 +92 331 3711752</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-copy">© 2026 Muhammad Shawaiz · Designed &amp; Built with <span class="footer-love">♥</span></div>
+  <div class="scroll-top" onclick="scrollToTop()">↑</div>
+</footer>
+
+ <script src="script.js"></script>
+</body>
+</html>
